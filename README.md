@@ -1,5 +1,5 @@
 
-# PulseProbe — Uptime Monitor + Status Page (Java • Spring Boot)
+# PulseProbe - Uptime Monitor + Status Page (Java • Spring Boot)
 
 Monitoramento de **uptime/latência** com agendamento interno, histórico e **status page pública** simples. Alternativa auto-hospedada a serviços pagos de monitoramento.
 
